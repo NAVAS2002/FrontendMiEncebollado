@@ -47,7 +47,7 @@ export default function Devices() {
         <div className="bg-surface-container-lowest border border-outline-variant rounded-xl p-stack-md flex flex-col gap-stack-sm">
           <h2 className="font-headline-md text-headline-md">Nuevo emparejamiento</h2>
           <p className="font-body-md text-body-md text-on-surface-variant">
-            Genera un código de un solo uso para vincular el celular de un mesero.
+            Genera un código de un solo uso para vincular el celular de un perro.
           </p>
           <div className="flex gap-stack-sm">
             <input
